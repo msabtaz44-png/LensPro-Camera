@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer gold precision ring -->
+    <path
+        android:pathData="M54,24A30,30 0 1,1 53.99,24Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F4B942"
+        android:fillColor="#0E1016" />
+    <!-- Inner machined lens ring -->
+    <path
+        android:pathData="M54,31A23,23 0 1,1 53.99,31Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#5A6070"
+        android:fillColor="#161A24" />
+    <!-- Aperture blades -->
+    <path
+        android:pathData="M54,35L65,48L54,54Z"
+        android:fillColor="#263042"
+        android:strokeWidth="0.8"
+        android:strokeColor="#F4B942" />
+    <path
+        android:pathData="M70,45L65,61L54,54Z"
+        android:fillColor="#1F2838"
+        android:strokeWidth="0.8"
+        android:strokeColor="#F4B942" />
+    <path
+        android:pathData="M65,69L49,68L54,54Z"
+        android:fillColor="#263042"
+        android:strokeWidth="0.8"
+        android:strokeColor="#F4B942" />
+    <path
+        android:pathData="M43,69L42,52L54,54Z"
+        android:fillColor="#1F2838"
+        android:strokeWidth="0.8"
+        android:strokeColor="#F4B942" />
+    <path
+        android:pathData="M38,47L54,35L54,54Z"
+        android:fillColor="#2D374D"
+        android:strokeWidth="0.8"
+        android:strokeColor="#F4B942" />
+    <!-- Glass reflection dot -->
+    <path
+        android:pathData="M54,47A7,7 0 1,1 53.99,47Z"
+        android:fillColor="#080A0F"
+        android:strokeWidth="1.4"
+        android:strokeColor="#F4B942" />
+    <path
+        android:pathData="M48,43A2.5,2.5 0 1,1 47.99,43Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7" />
+    <!-- Leica-style golden top indicator dot -->
+    <path
+        android:pathData="M74,30A2.6,2.6 0 1,1 73.99,30Z"
+        android:fillColor="#F4B942" />
+</vector>
